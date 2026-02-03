@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaptopWise • Tu asesor de laptops</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .hero-bg { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); }
+    .card-hover { transition: all 0.3s; }
+    .card-hover:hover { transform: translateY(-12px); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.2); }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-200 font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-slate-900 border-b border-slate-800 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 bg-cyan-500 rounded-2xl flex items-center justify-center text-slate-900 font-bold text-2xl">L</div>
+        <span class="text-3xl font-semibold tracking-tighter">LaptopWise</span>
+      </div>
+      <div class="hidden md:flex gap-10 text-lg">
+        <a href="#" class="hover:text-cyan-400 transition">Inicio</a>
+        <a href="#" class="hover:text-cyan-400 transition">Catálogo</a>
+        <a href="#" class="hover:text-cyan-400 transition">Asesoría</a>
+        <a href="#" class="hover:text-cyan-400 transition">Testimonios</a>
+        <a href="#" class="hover:text-cyan-400 transition">Contacto</a>
+      </div>
+      <button onclick="alert('¡Abriendo chat con asesor! (demo)')" 
+              class="bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-semibold px-8 py-3 rounded-2xl flex items-center gap-3 transition">
+        <i class="fas fa-comments"></i>
+        Chatea ahora
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg py-28 text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h1 class="text-6xl font-bold leading-tight mb-6">
+        Hola, ¿buscas la <span class="text-cyan-400">laptop perfecta</span>?
+      </h1>
+      <p class="text-2xl text-slate-400 mb-10">
+        Te asesoramos de forma honesta y personalizada.<br>
+        Sin presión de ventas, solo la mejor opción para ti.
+      </p>
+      <button onclick="alert('¡Bienvenido! Un asesor te contactará en menos de 5 minutos (demo)')" 
+              class="bg-white text-slate-900 font-bold text-xl px-14 py-6 rounded-3xl hover:scale-105 transition flex items-center gap-4 mx-auto">
+        <i class="fas fa-headset text-3xl"></i>
+        Hablar con un asesor gratis
+      </button>
+      <p class="text-sm text-slate-500 mt-6">Respuesta en menos de 2 minutos • 100% confidencial</p>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section class="max-w-7xl mx-auto px-6 py-24">
+    <div class="text-center mb-16">
+      <h2 class="text-5xl font-bold mb-4">Nuestro servicio al cliente</h2>
+      <p class="text-slate-400 text-xl">No vendemos laptops… te ayudamos a elegir la correcta</p>
+    </div>
+
+    <div class="grid md:grid-cols-4 gap-8">
+      <div class="bg-slate-900 p-8 rounded-3xl card-hover">
+        <div class="text-cyan-400 text-5xl mb-6">🎯</div>
+        <h3 class="text-2xl font-semibold mb-3">Asesoría personalizada</h3>
+        <p class="text-slate-400">Te preguntamos cómo la vas a usar y te recomendamos exactamente lo que necesitas.</p>
+      </div>
+      <div class="bg-slate-900 p-8 rounded-3xl card-hover">
+        <div class="text-cyan-400 text-5xl mb-6">📊</div>
+        <h3 class="text-2xl font-semibold mb-3">Comparativas reales</h3>
+        <p class="text-slate-400">Te mostramos pros y contras de 3-4 modelos sin rodeos.</p>
+      </div>
+      <div class="bg-slate-900 p-8 rounded-3xl card-hover">
+        <div class="text-cyan-400 text-5xl mb-6">💰</div>
+        <h3 class="text-2xl font-semibold mb-3">Presupuesto inteligente</h3>
+        <p class="text-slate-400">Encontramos la mejor relación calidad-precio según tu bolsillo.</p>
+      </div>
+      <div class="bg-slate-900 p-8 rounded-3xl card-hover">
+        <div class="text-cyan-400 text-5xl mb-6">🛡️</div>
+        <h3 class="text-2xl font-semibold mb-3">Soporte post-venta</h3>
+        <p class="text-slate-400">Te acompañamos incluso después de la compra (configuración, garantía, etc.).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Laptops destacadas -->
+  <section class="bg-slate-900 py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-16">Laptops que hemos recomendado esta semana</h2>
+      
+      <div class="grid md:grid-cols-3 gap-10">
+        <!-- Card 1 - Gaming -->
+        <div class="bg-slate-800 rounded-3xl overflow-hidden card-hover">
+          <img src="https://picsum.photos/id/1015/800/500" alt="Gaming laptop" class="w-full h-64 object-cover">
+          <div class="p-8">
+            <div class="flex justify-between items-start mb-4">
+              <div>
+                <span class="bg-red-500 text-xs px-4 py-1 rounded-full font-bold">GAMING</span>
+              </div>
+              <div class="text-right">
+                <span class="text-3xl font-bold">$1,299</span>
+              </div>
+            </div>
+            <h3 class="text-2xl font-semibold mb-2">ASUS ROG Strix G16</h3>
+            <p class="text-slate-400">RTX 4070 • i7-13650HX • 16" 165Hz</p>
+            <div class="mt-6 flex gap-4">
+              <span class="text-xs bg-slate-700 px-4 py-2 rounded-2xl">Estudiantes</span>
+              <span class="text-xs bg-slate-700 px-4 py-2 rounded-2xl">Creadores</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 - Ultrabook -->
+        <div class="bg-slate-800 rounded-3xl overflow-hidden card-hover">
+          <img src="https://picsum.photos/id/133/800/500" alt="Ultrabook" class="w-full h-64 object-cover">
+          <div class="p-8">
+            <div class="flex justify-between items-start mb-4">
+              <div>
+                <span class="bg-emerald-500 text-xs px-4 py-1 rounded-full font-bold">OFICINA</span>
+              </div>
+              <div class="text-right">
+                <span class="text-3xl font-bold">$899</span>
+              </div>
+            </div>
+            <h3 class="text-2xl font-semibold mb-2">Dell XPS 13 Plus</h3>
+            <p class="text-slate-400">i7 • 32GB • 1TB • 13.4" OLED</p>
+            <div class="mt-6 flex gap-4">
+              <span class="text-xs bg-slate-700 px-4 py-2 rounded-2xl">Profesionales</span>
+              <span class="text-xs bg-slate-700 px-4 py-2 rounded-2xl">Portabilidad</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 - Estudiante -->
+        <div class="bg-slate-800 rounded-3xl overflow-hidden card-hover">
+          <img src="https://picsum.photos/id/201/800/500" alt="Student laptop" class="w-full h-64 object-cover">
+          <div class="p-8">
+            <div class="flex justify-between items-start mb-4">
+              <div>
+                <span class="bg-purple-500 text-xs px-4 py-1 rounded-full font-bold">ESTUDIANTE</span>
+              </div>
+              <div class="text-right">
+                <span class="text-3xl font-bold">$649</span>
+              </div>
+            </div>
+            <h3 class="text-2xl font-semibold mb-2">Lenovo IdeaPad Slim 5</h3>
+            <p class="text-slate-400">Ryzen 7 • 16GB • 512GB • 16"</p>
+            <div class="mt-6 flex gap-4">
+              <span class="text-xs bg-slate-700 px-4 py-2 rounded-2xl">Universidad</span>
+              <span class="text-xs bg-slate-700 px-4 py-2 rounded-2xl">Presupuesto</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Botón flotante -->
+  <button onclick="alert('¡Chat abierto! Un asesor real te responderá ahora (demo)')" 
+          class="fixed bottom-8 right-8 bg-gradient-to-br from-cyan-500 to-blue-600 w-20 h-20 rounded-3xl shadow-2xl flex items-center justify-center hover:scale-110 transition text-4xl z-50">
+    💬
+  </button>
+
+  <!-- Footer -->
+  <footer class="bg-black py-16 text-center text-slate-500">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex items-center justify-center gap-3 mb-6">
+        <div class="w-9 h-9 bg-cyan-500 rounded-2xl flex items-center justify-center text-slate-900 font-bold text-2xl">L</div>
+        <span class="text-3xl font-semibold tracking-tighter text-white">LaptopWise</span>
+      </div>
+      <p>© 2026 LaptopWise • Asesoría honesta desde el primer clic</p>
+      <p class="text-xs mt-4">Hecho con ❤️ para tu práctica de GitHub Pages</p>
+    </div>
+  </footer>
+
+</body>
+</html>
